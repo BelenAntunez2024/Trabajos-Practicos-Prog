@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Profesional | Belen Antunez</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 
+        Justificación de etiquetas:
+        - <link>: Se utiliza para vincular la hoja de estilos externa CSS.
+    -->
+</head>
+<body>
+
+    <!-- <header>: Define el encabezado del documento, ideal para el logo y la navegación principal. -->
+    <header>
+        <div class="container">
+            <h1>Mi Portfolio</h1>
+            <!-- <nav>: Etiqueta semántica para contener bloques de enlaces de navegación. -->
+            <nav>
+                <ul>
+                    <li><a href="#sobre-mi">Sobre Mí</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- <main>: Representa el contenido principal y único del <body> del documento. -->
+    <main>
+        <!-- <section>: Se utiliza para agrupar contenido temáticamente relacionado dentro del documento. -->
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <h2>Hola, soy Belen Antunez</h2>
+                <p>Desarrolladora Web Full Stack</p>
+            </div>
+        </section>
+
+        <section id="sobre-mi">
+            <div class="container">
+                <h3>Sobre Mí</h3>
+                <p>Apasionada por el diseño web moderno y el desarrollo de interfaces limpias, atractivas y funcionales. 
+                    Busco aplicar mis conocimientos y habilidades en entornos de trabajo dinámicos y desafiantes, 
+                    donde pueda seguir creciendo profesionalmente y contribuir al éxito de proyectos innovadores.</p>
+            </div>
+        </section>
+
+        <section id="proyectos">
+            <div class="container">
+                <h3>Mis Proyectos</h3>
+                <div class="grid-proyectos">
+                    <!-- <article>: Representa una composición autónoma en un documento, como una entrada de blog o un proyecto. -->
+                    <article class="card-proyecto">
+                        <h4>Tienda Online Wisteria</h4>
+                        <p>E-commerce moderno con integración de métodos de pago y gestión de carrito de compras en tiempo real.</p>
+                    </article>
+                    <article class="card-proyecto">
+                        <h4>PsicoTurnos</h4>
+                        <p>Pagina Web para la gestión de turnos de un Psicologo.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <div class="container">
+                <h3>Contacto</h3>
+                <p>¿Tienes un proyecto en mente? ¡Hablemos!</p>
+                <a href="beluantunez99@gmail.com" class="btn-contacto">Enviar Mensaje</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- <footer>: Define el pie de página, usualmente contiene información de autoría, copyright y enlaces sociales. -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Mi Portfolio Profesional. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
