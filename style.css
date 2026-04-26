@@ -1,0 +1,144 @@
+/* 
+    DISEÑO PROFESIONAL - PORTFOLIO 
+    Explicación: Se utiliza una paleta de colores sobria (azules profundos y blancos rotos) 
+    para transmitir formalidad y confianza. 
+*/
+
+/* 1. Reset básico y tipografía */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* 2. Clase: .container (Estructura)
+   Esta clase se encarga de centrar el contenido y limitar su ancho máximo 
+   para una mejor lectura en pantallas grandes. 
+*/
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 3. Estilos de Encabezado y Navegación */
+header {
+    background-color: #0f172a; /* Azul muy oscuro para contraste formal */
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* 4. Sección Hero (Impacto inicial) */
+.hero-section {
+    padding: 100px 0;
+    text-align: center;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: white;
+    margin-bottom: 40px;
+}
+
+.hero-section h2 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* 5. Secciones Genéricas */
+section {
+    padding: 60px 0;
+}
+
+h3 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #3b82f6;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* 6. Clase: .card-proyecto (Grid de Proyectos)
+   Utiliza flexbox/grid para presentar los trabajos de forma ordenada.
+   Se aplica una sombra suave para dar profundidad (efecto premium).
+*/
+.grid-proyectos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card-proyecto {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #e2e8f0;
+}
+
+.card-proyecto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+}
+
+.card-proyecto h4 {
+    margin-bottom: 10px;
+    color: #3b82f6;
+}
+
+/* 7. Clase: .btn-contacto (Botón de Acción)
+   Diseño de botón con bordes redondeados y cambio de color al pasar el cursor.
+*/
+.btn-contacto {
+    display: inline-block;
+    background-color: #3b82f6;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+.btn-contacto:hover {
+    background-color: #2563eb;
+}
+
+/* 8. Pie de página */
+footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 40px 0;
+    margin-top: 60px;
+}
