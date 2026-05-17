@@ -1,0 +1,110 @@
+// ==========================================
+// DESAFÍOS
+// ==========================================
+
+// 1. Crear una función que diga si un número es par o impar.
+function verificarParImpar(num){
+    //El % 2 se fija si el num es divisible por 2.
+    if(num % 2 === 0 ){
+        console.log(`${num} es un numero PAR.`)
+    }else{
+        console.log(`${num} es un numero IMPAR`)
+    }
+}
+//PRUEBA
+verificarParImpar(7);
+verificarParImpar(12);
+
+// 2. Recorrer un array y mostrar solo los números mayores a 100.
+const listaNumeros = [45, 200, 1, 54, 120, 90, 22, 400];
+ console.log("Numeros mayores a 100:");
+ for(let num of listaNumeros){ // Recorremos la lista de numeros.
+    if(num > 100){ //FILTRA
+        console.log(num); //Se ejecutaran solos los mayores a 100.
+    }
+ }
+
+// 3. Crear un objeto "alumno" con nombre, edad y curso.
+const alumno = {
+    nombre: "LUJAN",
+    edad: 16,
+    curso: "6to grado"
+};
+console.log("Alumno:", alumno)
+
+// 4. Control de acceso: si la edad es mayor o igual a 18, mostrar "Puedes pasar", si no, "Acceso denegado".
+function controlAcceso(edad){   //Definimos la funcion que recibe un parametro. 
+    if (edad >= 18){ //SI SE CUMPLE LA CONDICION
+        console.log("Puedes Pasar!")
+    }else{
+        console.log("Acceso denegado, Es menor de edad")
+    }
+}
+
+//Prueba
+controlAcceso(17);
+controlAcceso(23);
+
+// 5. Tabla de multiplicar: usar un bucle para imprimir los resultados del 5x1 al 5x10.
+console.log("Tabla del 5:")
+for(let i = 1; i<= 10; i++){  //La variable i arranca en 1 y cada vuelta aumenta uno. hasta llegar a 10
+    let resultado = 5 * i; //El resultado sera de 5 por el valor actual de i.
+    console.log(`5 x ${i} = ${resultado}`)
+}
+
+// 6. Cuenta regresiva: usar un bucle "while" para contar del 10 al 0 y mostrar "¡Despegue! 🚀".
+let cuentaRegresiva = 10; //Definimos la variable cuentaRegresiva y le asignamos el valor 10.
+while (cuentaRegresiva >=0){ //Se ejecutara mientras el numero sea mayor o igual a 0.
+    console.log(cuentaRegresiva);
+
+    cuentaRegresiva --; //Restamos 1 en cada vuelta.
+}
+console.log("¡Despegue!")
+
+// 7. Buscador de tesoros: recorrer un array de objetos y detener el bucle (break) cuando encuentres el que tiene nombre: "Oro".
+const tesoros = [{nombre: "pala"}, {nombre: "Gema"}, {nombre: "Oro"}, {nombre: "Mapa"}, {nombre: "Llave"}] // Definimos la lista de tesoros.
+for (let objeto of tesoros){ // Recorremos la lista de tesoros.
+    if (objeto.nombre === "Oro"){ //SI SE CUMPLE LA CONDICION
+        console.log("¡Encontré el tesoro!");
+        //Cortamos el bucle.
+        break;
+    }
+}
+// 8. Filtro de precios: sumar todos los elementos de un array de precios, pero saltar (continue) los que sean 0 o negativos.
+const precios = [10, 0, -5, 25, 40, -10]; // Definimos la lista de precios.
+let totalSumado = 0; //Definimos la variable totalSumado y le asignamos 0. 
+for (let precio of precios){ //Recorremos la lista de precios.
+    if(precio <= 0){ //Si el precio es menor o igual a 0.
+        continue; //Continua con el siguiente precio.
+    }
+    totalSumado += precio; //Si el precio es mayor a 0 se suma al total.
+}
+console.log(`Total sumado ${totalSumado}`)
+
+// 9. Calculadora de IVA: crear una función que reciba un precio y le sume el 21% (multiplicar por 1.21).
+function calcularIVA(precio){
+ return precio * 1.21; //Multiplica el precio por 1.21
+}
+let resultado = calcularIVA(1000); //Definimos la variable resultado y le asignamos el valor del precio con IVA.
+console.log(`El precio con IVA es de ${resultado}`)
+
+
+// 10. Semáforo lógico: usar condicionales para mostrar "Siga" si es verde, "Precaución" si es amarillo y "Pare" si es rojo.
+
+function controlSemaforo(color) {
+  const colorMin = color.toLowerCase(); // Convertimos el texto a minúsculas para que no importe cómo se escriba
+  if (colorMin === "verde") {
+    console.log("Siga");
+  } else if (colorMin === "amarillo") {
+    console.log("Precaución");
+  } else if (colorMin === "rojo") {
+    console.log("Pare");
+  } else {
+    console.log("Color no válido para un semáforo.");
+  }
+}
+
+// Pruebas:
+controlSemaforo("Verde");    // Siga
+controlSemaforo("ROJO");     // Pare
+controlSemaforo("Azul");     // Color no válido...
